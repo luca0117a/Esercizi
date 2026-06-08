@@ -1,0 +1,62 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   0.040534500s  INFO prepare_target{force=false package_id=Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap) target="Stack_and_heap"}: cargo::core::compiler::fingerprint: fingerprint error for Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap)/Check { test: false }/TargetInner { name: "Stack_and_heap", doc: true, ..: with_path("C:\\Users\\lucaa\\Desktop\\Programmazione di sistema\\Esercizi\\Stack_and_heap\\src\\main.rs", Edition2024) }
+   0.040624100s  INFO prepare_target{force=false package_id=Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap) target="Stack_and_heap"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap\target\debug\.fingerprint\Stack_and_heap-03b6978ef370712b\bin-Stack_and_heap`
+
+Caused by:
+    Impossibile trovare il file specificato. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.076641900s  INFO prepare_target{force=false package_id=Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap) target="Stack_and_heap"}: cargo::core::compiler::fingerprint: fingerprint error for Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap)/Check { test: true }/TargetInner { name: "Stack_and_heap", doc: true, ..: with_path("C:\\Users\\lucaa\\Desktop\\Programmazione di sistema\\Esercizi\\Stack_and_heap\\src\\main.rs", Edition2024) }
+   0.076701300s  INFO prepare_target{force=false package_id=Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap) target="Stack_and_heap"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap\target\debug\.fingerprint\Stack_and_heap-529ee719d59cb9c8\test-bin-Stack_and_heap`
+
+Caused by:
+    Impossibile trovare il file specificato. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking Stack_and_heap v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Stack_and_heap)
+error: could not compile `Stack_and_heap` (bin "Stack_and_heap" test) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `Stack_and_heap` (bin "Stack_and_heap") due to 2 previous errors

@@ -1,0 +1,58 @@
+   0.037766900s  INFO prepare_target{force=false package_id=Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections) target="Collections"}: cargo::core::compiler::fingerprint: fingerprint error for Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections)/Check { test: false }/TargetInner { name: "Collections", doc: true, ..: with_path("C:\\Users\\lucaa\\Desktop\\Programmazione di sistema\\Esercizi\\Collections\\src\\main.rs", Edition2024) }
+   0.037870800s  INFO prepare_target{force=false package_id=Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections) target="Collections"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections\target\debug\.fingerprint\Collections-4955e1b2599a1f92\bin-Collections`
+
+Caused by:
+    Impossibile trovare il file specificato. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.056937600s  INFO prepare_target{force=false package_id=Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections) target="Collections"}: cargo::core::compiler::fingerprint: fingerprint error for Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections)/Check { test: true }/TargetInner { name: "Collections", doc: true, ..: with_path("C:\\Users\\lucaa\\Desktop\\Programmazione di sistema\\Esercizi\\Collections\\src\\main.rs", Edition2024) }
+   0.056994300s  INFO prepare_target{force=false package_id=Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections) target="Collections"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections\target\debug\.fingerprint\Collections-5b22227e5a83c029\test-bin-Collections`
+
+Caused by:
+    Impossibile trovare il file specificato. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking Collections v0.1.0 (C:\Users\lucaa\Desktop\Programmazione di sistema\Esercizi\Collections)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.45s
